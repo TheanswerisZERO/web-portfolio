@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@100..900&family=Poppins:ital,wght@0,400;0,600;0,800;1,700&family=Share+Tech+Mono&display=swap');
+
+.educacion {
+    display: block;
+    justify-content: space-between;
+    margin-top: 200px;
+    text-align: center;
+}
+.educacion .text {
+    color: white;
+    font-weight: 400;
+    font-size: 2.6rem;
+    margin-top: 1rem;
+    font-family: 'Share Tech Mono', monospace;
+}
+
+.cursor {
+    font-size: 2.6rem; /* igual que el texto */
+    height: 2.6rem;
+    width: 0.15em;
+    background: cyan; /* si es un bloque */
+    display: inline-block;
+    vertical-align: middle;
+    animation: blink 1s steps(2, start) infinite;
+    background: cyan;
+}
+
+@keyframes blink {
+    to { opacity: 0; }
+}
+.educacion h2{
+    color: cyan;
+    font-weight: 800;
+    text-transform: uppercase;
+    font-size: 3rem;
+
+}
+
+.educacion .certificacion-card::after {
+    content: '';
+    display: block;
+    width: 50px;
+    height: 4px;
+    background-color: cyan;
+    margin: 1rem auto 0;
+    border-radius: 2px;
+}
+.educacion .certificacion-card:nth-child(1){
+    margin-top: 50px;
+}
+
+
+.educacion .certificacion-card {
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin: 1rem 0;
+    transition: background-color 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.educacion .certificacion-card:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.educacion .certificacion-card .card-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.educacion .certificacion-card .card-header .pdf-icon {
+    font-size: 5rem;
+    align-items: center;
+    margin-right: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    color: gradient(90deg, cyan, blue);
+    
+}
+.educacion .certificacion-card .card-header h3{
+    color: cyan;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-weight: 800;
+    font-size: 2rem;
+}
+.educacion .certificacion-card p{
+    color: white;
+    font-weight: 400;
+    font-size: 2.2rem;
+   margin-bottom: 0.5rem;
+    font-family: 'Share Tech Mono', monospace;
+    text-align: center;
+}
+.educacion .certificacion-card .btn-ver-pdf {
+    background: linear-gradient(90deg, cyan, blue);
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.educacion .certificacion-card .btn-ver-pdf:hover {
+    background-color: darkcyan;
+}

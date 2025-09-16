@@ -1,0 +1,306 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Mono:wght@100..900&family=Poppins:ital,wght@0,400;0,600;0,800;1,700&display=swap');
+
+
+
+.habilidades{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px; /* Espacio entre las dos cajas */
+}
+
+
+.container1,
+.container2 {
+    width: 50%;
+    height: auto;
+    padding: 75px 40px;
+    margin: 0; /* Elimina margin-left */
+    box-sizing: border-box;
+}
+
+.heading{
+    text-align: center;
+    text-decoration: none;
+    text-underline-offset: 10px;
+    text-decoration-thickness: 5px;
+    margin-bottom: 50px;
+}
+
+.bar{
+    font-size: 23px;
+}
+
+
+.tecnical-bars .bar{
+   margin: 40px 0;
+}
+
+.tecnical-bars .bar:first-child{
+    margin-top: 0;
+}
+
+.tecnical-bars .bar:last-child{
+    margin-bottom: 0;
+    
+}
+.tecnical-bars .bar .info {
+    margin-bottom:5px;
+}
+
+.tecnical-bars .bar .info span{
+    margin-bottom: 5px;
+    font-size: 17px;
+    font-weight: 500;
+    width: 100%;
+    animation: showText 0.5s 1s linear forwards;
+    opacity: 0;
+}
+
+.tecnical-bars .bar .progress-line {
+    position: relative;
+    border-radius: 10px;
+    width: 100%;
+    height: 5px;
+    transform: scaleX(0);
+    background-color: gray;
+    animation: animate 1s cubic-bezier(1,0,0.5,1) forwards;
+    transform-origin: left;
+
+}
+
+
+
+@keyframes animate{
+    100%{
+        transform: scaleX(1);
+    }
+}
+
+@keyframes showText{
+    100%{
+        opacity: 1;
+    }
+}
+
+.tecnical-bars .bar .progress-line span{
+    height:100%;
+    width: 100%;
+    background: cyan;
+    position: absolute;
+    border-radius: 10px;
+    animation: animate 1.5s cubic-bezier(1,0,0.5,1) forwards;
+    transform: scaleX(0);
+    transform-origin: left;
+    box-shadow: inset 0 0 10px rgba(0,255,255,0.5),
+                0 0 10px rgba(0,255,255,0.5);
+}
+
+
+.progress-line span::after{
+    position: absolute;
+    padding: 1px 8px;
+    background-color:#000 ;
+    color: #fff;
+    font-size: 12px;
+    border-radius: 3px;
+    top: -28px;
+    right: -20px;
+    animation: showText 0.5s 1.5s linear forwards;
+    opacity:0;
+
+}
+
+.progress-line.html span::after{
+    content: "70%";
+}
+
+
+.progress-line.css span::after{
+    content: "50%";
+}
+
+
+.progress-line.js span::after{
+    content: "30%";
+}
+
+.progress-line.react span::after{
+    content: "10%";
+}
+
+.progress-line.node span::after{
+    content: "20%";
+}
+
+.progress-line.php span::after{
+    content: "20%";
+}
+
+.progress-line span::before{
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 0;
+    border: 7px solid transparent;
+    border-bottom-width:0px;
+    border-right-width: 0px;
+    border-top-color:cyan ;
+    top: -10px;
+    right: 0;
+    animation: showText 0.5s 1.5s linear forwards;
+    opacity:0;
+}
+
+
+@keyframes showText{
+    100%{
+        opacity: 1;
+    }
+}
+
+
+.radial-bars{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: flex-start;
+}
+
+.radial-bars .radial-bar{
+    width: 50%;
+    height: 170px;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+
+.radial-bars .radial-bar svg{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 120px;
+    height: 160px;
+
+}
+
+.radial-bars .radial-bar .progress-bar{
+      stroke-width: 10;
+      stroke: gray;
+      fill: transparent;
+      stroke-dasharray: 502;
+      stroke-dashoffset: 502;
+      stroke-linecap: round;
+      animation: animate-bar 1s linear forwards;
+}
+
+@keyframes animate-bar{
+    to{
+        stroke-dashoffset: -1;
+    }
+}
+
+.path{
+    stroke-width: 10;
+    stroke: cyan;
+    fill: transparent;
+    stroke-dasharray: 502;
+    stroke-dashoffset: 502;
+    stroke-linecap: round;
+    box-shadow: inset 0 0 10px rgba(0,255,255,0.5),
+                0 0 10px rgba(0,255,255,0.5);
+}
+
+.path-1{animation: animate-path1 1s 1s linear forwards}
+.path-2{animation: animate-path2 1s 1s linear forwards}
+.path-3{animation: animate-path3 1s 1s linear forwards}
+.path-4{animation: animate-path4 1s 1s linear forwards}
+.path-5{animation: animate-path5 1s 1s linear forwards}
+
+@keyframes animate-path1{
+    100%{
+        stroke-dashoffset: 251;
+    }
+}
+
+@keyframes animate-path2{
+    100%{
+        stroke-dashoffset: 100.4;
+    }
+}
+
+
+@keyframes animate-path3{
+    100%{
+        stroke-dashoffset: 200.8;
+    }
+}
+
+
+@keyframes animate-path4{
+    100%{
+        stroke-dashoffset: 50.2;
+    }
+}
+
+@keyframes animate-path5{
+    100%{
+        stroke-dashoffset: 225.9;
+    }
+}
+
+.radial-bar .percentage {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 20px;
+    font-weight: 600;
+    animation: showText 0.5s 1s linear forwards;
+    opacity: 0;
+
+}
+
+
+.radial-bar .texto {
+    width: 100%;
+    position: absolute;
+    text-align: center;
+    left: 50%;
+    bottom: -5px;
+    transform: translateX(-50%);
+    font-size: 15px;
+    font-weight: 500;
+    animation: showText 0.5s 1s linear forwards;
+    opacity: 0;
+}
+
+@media (max-width: 900px) {
+    .habilidades {
+        flex-direction: column;
+        gap: 30px;
+        align-items: stretch;
+    }
+    .container1,
+    .container2 {
+        width: 100%;
+        padding: 60px 25px;
+    }
+}
+
+@media (max-width: 600px) {
+    .habilidades {
+        flex-direction: column;
+        gap: 20px; /* Espacio entre las cajas en columna */
+        align-items: stretch;
+    }
+    .container1,
+    .container2 {
+        width: 100%;
+        padding: 40px 15px;
+    }
+}

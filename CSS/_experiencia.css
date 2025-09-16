@@ -1,0 +1,105 @@
+.experiencias{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 600px;
+    justify-content: space-between;
+}
+
+
+.experiencias .card{
+  
+    width: 400px;
+    height: 600px;
+    margin-left: 30px;
+    border: #00ffe7 3px outset;
+    border-radius: 20px;
+    box-shadow: 0 0 10px 2px #00ffe7;
+
+}
+
+.experiencias .card .img{
+    width: 100%;
+    height: 250px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+    border: #00ffe7 1px solid;
+}
+
+.experiencias .card .img img{
+    width: 100%;
+    height: 250%;
+    background-position: cover;
+    background-size: cover;
+}
+ .experiencias .card .img::after {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: linear-gradient(135deg, #00ffe7 0%, #0057ff 100%);
+    opacity: 0;
+    transition: opacity 0.3s;
+    z-index: 1;
+}
+
+.experiencias .card .img:hover::after {
+    opacity: 0.3;
+    animation: ease-in-out 0.1s;
+}
+
+.info{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.info .title{
+    margin-top: 20px;
+    font-size: 25px;
+}
+
+.info .descripcion{
+    text-align: center;
+    font-size: 14px;
+    margin-bottom:15px;
+
+}
+ 
+.info .linea {
+    width: 90%;
+    color: cyan;
+    box-shadow: 0 0 2px 2px #00ffe7;
+}
+
+.info .tecnologias{
+    text-transform: uppercase;
+    font-size: 18px;
+    color: gray;
+    margin-bottom: 15px;
+    font-weight: 800;
+}
+
+.info .btn-ver-mas{
+    margin-top: 15px;
+    border:  1px solid cyan;
+    padding: 20px;
+    width: 150px;
+    color: white;
+    font-size: 14px;
+    text-align: center;
+    ruby-align: auto;
+    border-radius: 30px;
+    
+    
+}
+
+
+.info .btn-ver-mas:hover{
+    background: cyan;
+    color: black;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 0 10px 2px #00ffe7;
+    transition: all 0.3s ease-in-out;
+}
